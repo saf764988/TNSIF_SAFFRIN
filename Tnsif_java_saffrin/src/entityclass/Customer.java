@@ -1,4 +1,4 @@
-package com.tnsif.entityclass;
+package entityclass;
 
 public class Customer {
     private int id;

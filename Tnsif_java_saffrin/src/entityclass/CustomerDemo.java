@@ -1,4 +1,4 @@
-package com.tnsif.entityclass;
+package entityclass;
 
 public class CustomerDemo {
     public static void main(String[] args) {
